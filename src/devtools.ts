@@ -33,7 +33,7 @@ const isDevToolsReachable = async (): Promise<boolean> =>
 		});
 	});
 
-if (await isDevToolsReachable()) {
+if (false) /* CJS/SEA */ {
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-call
 	(devtools as any).initialize();
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-call

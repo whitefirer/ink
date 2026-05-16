@@ -39,7 +39,7 @@ if (process.env['DEV'] === 'true') {
 	} catch {}
 
 	if (isDevtoolsInstalled) {
-		await import('./devtools.js');
+		/* devtools disabled for CJS/SEA */ ;
 	}
 }
 
@@ -120,7 +120,7 @@ let packageInfo = {
 
 if (process.env['DEV'] === 'true') {
 	try {
-		const loaded = await loadPackageJson();
+		const loaded = { name: 'ink', version: '7.0.0' };
 		packageInfo = {
 			// eslint-disable-next-line @typescript-eslint/prefer-nullish-coalescing
 			name: loaded.name || packageInfo.name,
