@@ -1,5 +1,8 @@
 [![](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://github.com/vshymanskyy/StandWithUkraine/blob/main/docs/README.md)
 
+> **This fork** adds CJS/SEA compatibility. Top-level await removed from reconciler and devtools so the package can be bundled with esbuild --format=cjs for use in Node.js Single Executable Applications (SEA). See [cjs-sea](https://github.com/whitefirer/ink/tree/cjs-sea) branch. Tag: `v7.0.3-cjs-sea`.
+
+
 ---
 
 <div align="center">
