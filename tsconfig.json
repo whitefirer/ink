@@ -1,15 +1,18 @@
 {
-	"extends": "@sindresorhus/tsconfig",
-	"compilerOptions": {
-		"outDir": "build",
-		"lib": [
-			"DOM",
-			"DOM.Iterable",
-			"ES2023"
-		],
-		"sourceMap": true,
-		"jsx": "react",
-		"isolatedModules": true
-	},
-	"include": ["src"]
+  "extends": "@sindresorhus/tsconfig",
+  "compilerOptions": {
+    "outDir": "build",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2023"
+    ],
+    "sourceMap": true,
+    "jsx": "react",
+    "isolatedModules": true,
+    "noUnusedLocals": false
+  },
+  "include": [
+    "src"
+  ]
 }
